@@ -16,13 +16,14 @@
 
 | Plugin version | Cordova CLI | Cordova Android | Cordova iOS | CocoaPods |
 | -------------- | ----------- | --------------- | ----------- | --------- |
-| 1.0.0          | 10.0.0      | 8.0.0           | 5.1.1       | 1.8.0     |
-| 2.0.0          | 10.0.0      | 8.0.0           | 6.0.0       | 1.8.0     |
-| 3.0.0          | 10.0.0      | 9.0.0           | 6.0.0       | 1.8.0     |
-| 4.0.0          | 10.0.0      | 12.0.0          | 6.0.0       | 1.8.0     |
-| 5.0.0          | 10.0.0      | 12.0.0          | 6.0.0       | 1.8.0     |
-| 6.0.0          | 10.0.0      | 12.0.0          | 6.0.0       | 1.8.0     |
-| 7.0.0          | 10.0.0      | 12.0.0          | 6.0.0       | 1.8.0     |
+| 1.0.0          | 10.0.0      | 8.0.0           | 5.1.1       | >= 1.8.0  |
+| 2.0.0          | 10.0.0      | 8.0.0           | 6.0.0       | >= 1.8.0  |
+| 3.0.0          | 10.0.0      | 9.0.0           | 6.0.0       | >= 1.8.0  |
+| 4.0.0          | 10.0.0      | 12.0.0          | 6.0.0       | >= 1.8.0  |
+| 5.0.0          | 10.0.0      | 12.0.0          | 6.0.0       | >= 1.8.0  |
+| 6.0.0          | 10.0.0      | 12.0.0          | 6.0.0       | >= 1.8.0  |
+| 7.0.0          | 10.0.0      | 12.0.0          | 6.0.0       | >= 1.8.0  |
+| 8.0.0          | 12.0.0      | 14.0.0          | 7.0.0       | >= 1.12.0 |
 
 To install from the command line:
 
@@ -89,13 +90,17 @@ _Note:_ This plugin's default `FCM_VERSION` is 24.1.0.
 **System:**
 
 - `Xcode`: `11.0` or greater.
-- `CocoaPods`: `1.8.0` or greater. Preferably `1.9.x`
-- `Ruby`: `2.0.0` or greater.
+- `CocoaPods`: `1.12.0` or greater. Preferably `1.17.x`
+- `Ruby`: `2.6` or greater. Recommended setup would be `3.2` or greater.
+
+> [!NOTE]
+> Xcode 27 has become strict about minimum supported OS requirements. If you are building
+> with Xcode 27, you will need to install Cordova-iOS >= 8.2.0.
 
 **Cordova:**
 
-- `cordova-cli`: `10.0.0` or greater.
-- `cordova-ios`: `6.0.0` or greater. Preferably `6.1.x`
+- `cordova-cli`: `12.0.0` or greater.
+- `cordova-ios`: `7.0.0` or greater. Preferably `8.2.0` or greater.
 
 ### CocoaPods
 
