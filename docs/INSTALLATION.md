@@ -72,7 +72,7 @@ To work together, make sure your `FCM_VERSION` variable matches the version used
   "cordova": {
     "plugins": {
       "@havesource/cordova-plugin-push": {
-        "ANDROIDX_CORE_VERSION": "1.16.0",
+        "ANDROIDX_CORE_VERSION": "1.18.0",
         "FCM_VERSION": "25.0.2"
       }
     },
