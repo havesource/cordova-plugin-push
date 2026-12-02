@@ -73,7 +73,7 @@ To work together, make sure your `FCM_VERSION` variable matches the version used
     "plugins": {
       "@havesource/cordova-plugin-push": {
         "ANDROIDX_CORE_VERSION": "1.16.0",
-        "FCM_VERSION": "24.1.0"
+        "FCM_VERSION": "25.0.2"
       }
     },
     "platforms": []
@@ -81,7 +81,7 @@ To work together, make sure your `FCM_VERSION` variable matches the version used
 }
 ```
 
-_Note:_ This plugin's default `FCM_VERSION` is 24.1.0.
+_Note:_ This plugin's default `FCM_VERSION` is 25.0.2.
 
 ## iOS details
 
