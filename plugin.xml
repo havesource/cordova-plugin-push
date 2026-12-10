@@ -78,8 +78,10 @@
     <source-file src="src/android/com/adobe/phonegap/push/PushDismissedHandler.kt" target-dir="java/com/adobe/phonegap/push/"/>
   </platform>
 
-  <platform name="ios">
-    <preference name="IOS_FIREBASE_MESSAGING_VERSION" default="11.8.0"/>
+  <platform name="ios" package="swift">
+    <preference name="IOS_FIREBASE_MESSAGING_VERSION" default="12.14.0"/>
+
+    <hook type="after_plugin_install" src="hooks/ios/after_plugin_install.js" />
 
     <config-file target="config.xml" parent="/*">
       <feature name="PushNotification">
@@ -102,13 +104,13 @@
       <string>production</string>
     </config-file>
 
-    <source-file src="src/ios/AppDelegate+PushPlugin.m"/>
+    <source-file src="src/ios/CDVAppDelegate+notification.m"/>
     <source-file src="src/ios/PushPlugin.m"/>
     <source-file src="src/ios/PushPluginConstants.m"/>
     <source-file src="src/ios/PushPluginFCM.m"/>
     <source-file src="src/ios/PushPluginSettings.m"/>
 
-    <header-file src="src/ios/AppDelegate+PushPlugin.h"/>
+    <header-file src="src/ios/CDVAppDelegate+notification.h"/>
     <header-file src="src/ios/PushPlugin.h"/>
     <source-file src="src/ios/PushPluginConstants.h"/>
     <header-file src="src/ios/PushPluginFCM.h"/>
@@ -121,9 +123,8 @@
         <source url="https://cdn.cocoapods.org/"/>
       </config>
       <pods use-frameworks="true">
-        <pod name="Firebase/Messaging" spec="$IOS_FIREBASE_MESSAGING_VERSION" />
+        <pod name="Firebase/Messaging" spec="$IOS_FIREBASE_MESSAGING_VERSION" nospm="true" />
       </pods>
     </podspec>
   </platform>
-
 </plugin>

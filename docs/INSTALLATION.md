@@ -14,16 +14,18 @@
 
 ## Installation Requirements
 
-| Plugin version | Cordova CLI | Cordova Android | Cordova iOS | CocoaPods |
-| -------------- | ----------- | --------------- | ----------- | --------- |
-| 1.0.0          | 10.0.0      | 8.0.0           | 5.1.1       | >= 1.8.0  |
-| 2.0.0          | 10.0.0      | 8.0.0           | 6.0.0       | >= 1.8.0  |
-| 3.0.0          | 10.0.0      | 9.0.0           | 6.0.0       | >= 1.8.0  |
-| 4.0.0          | 10.0.0      | 12.0.0          | 6.0.0       | >= 1.8.0  |
-| 5.0.0          | 10.0.0      | 12.0.0          | 6.0.0       | >= 1.8.0  |
-| 6.0.0          | 10.0.0      | 12.0.0          | 6.0.0       | >= 1.8.0  |
-| 7.0.0          | 10.0.0      | 12.0.0          | 6.0.0       | >= 1.8.0  |
-| 8.0.0          | 12.0.0      | 14.0.0          | 7.0.0       | >= 1.12.0 |
+| Plugin version | Cordova CLI | Cordova Android | Cordova iOS | CocoaPods      |
+| -------------- | ----------- | --------------- | ----------- | -------------- |
+| 1.0.0          | 10.0.0      | 8.0.0           | 5.1.1       | >= 1.8.0       |
+| 2.0.0          | 10.0.0      | 8.0.0           | 6.0.0       | >= 1.8.0       |
+| 3.0.0          | 10.0.0      | 9.0.0           | 6.0.0       | >= 1.8.0       |
+| 4.0.0          | 10.0.0      | 12.0.0          | 6.0.0       | >= 1.8.0       |
+| 5.0.0          | 10.0.0      | 12.0.0          | 6.0.0       | >= 1.8.0       |
+| 6.0.0          | 10.0.0      | 12.0.0          | 6.0.0       | >= 1.8.0       |
+| 7.0.0          | 10.0.0      | 12.0.0          | 6.0.0       | >= 1.8.0       |
+| 8.0.0          | 12.0.0      | 14.0.0          | 7.0.0       | >= 1.12.0 [^1] |
+
+[^1]: Starting with plugin version 8.0.0, CocoaPods is only required when using Cordova iOS 7.x. Cordova iOS 8.0.0 and greater uses Swift Package Manager.
 
 To install from the command line:
 
@@ -89,20 +91,29 @@ _Note:_ This plugin's default `FCM_VERSION` is 25.0.2.
 
 **System:**
 
-- `Xcode`: `11.0` or greater.
+- `Xcode`: `16.2` or greater.
+- iOS deployment target: `15.0` or greater. See [Deployment Target](#deployment-target).
+- `cordova-ios`: `7.0.0` or greater. Preferably `8.2.0` or greater.
+- `cordova-cli`: `12.0.0` or greater.
+
+**Only when using Cordova iOS 7.x (CocoaPods):**
+
 - `CocoaPods`: `1.12.0` or greater. Preferably `1.17.x`
 - `Ruby`: `2.6` or greater. Recommended setup would be `3.2` or greater.
 
 > [!NOTE]
-> Xcode 27 has become strict about minimum supported OS requirements. If you are building
-> with Xcode 27, you will need to install Cordova-iOS >= 8.2.0.
-
-**Cordova:**
-
-- `cordova-cli`: `12.0.0` or greater.
-- `cordova-ios`: `7.0.0` or greater. Preferably `8.2.0` or greater.
+> Xcode 27 has become strict about minimum supported OS requirements. It only supports a
+> minimum deployment target of iOS 15.0 or greater.
+> 
+> If you are building with Xcode 27, you will need to install Cordova-iOS >= 8.2.0.
+>
+> Independent of the Xcode version, this plugin requires the `deployment-target`
+> preference to be set to `15.0` or greater. See [Deployment Target](#deployment-target).
 
 ### CocoaPods
+
+> [!NOTE]
+> CocoaPods is only used when installing this plugin with Cordova iOS 7.x. The CocoaPods trunk became read-only in December 2026, and support for CocoaPods will be removed in the next major release of this plugin. It is recommended to upgrade to Cordova iOS 8.0.0 or greater.
 
 To install CocoaPods, please follow the installation instructions [here](https://guides.cocoapods.org/using/getting-started). Since version `1.8.0` and greater, the pod repo no longer needs to be setup or fetched. Pods specs will be fetched directly from the **CocoaPods CDN**.
 
