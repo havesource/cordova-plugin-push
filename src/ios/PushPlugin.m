@@ -24,7 +24,7 @@
  */
 
 #import "PushPlugin.h"
-#import "CDVAppDelegate+notification.h"
+#import "CDVAppDelegate+PushPlugin.h"
 #import "PushPluginConstants.h"
 #import "PushPluginFCM.h"
 #import "PushPluginSettings.h"
