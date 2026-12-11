@@ -1,15 +1,15 @@
 //
-//  CDVAppDelegate+notification.m
+//  CDVAppDelegate+PushPlugin.m
 //
 //  Created by Robert Easterday on 10/26/12.
 //
 
-#import "CDVAppDelegate+notification.h"
+#import "CDVAppDelegate+PushPlugin.h"
 #import "PushPlugin.h"
 #import "PushPluginConstants.h"
 #import <objc/runtime.h>
 
-@implementation CDVAppDelegate (notification)
+@implementation CDVAppDelegate (PushPlugin)
 
 // its dangerous to override a method from within a category.
 // Instead we will use method swizzling. we set this up in the load call.
