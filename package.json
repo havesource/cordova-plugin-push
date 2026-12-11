@@ -23,7 +23,7 @@
   "homepage": "https://github.com/havesource/cordova-plugin-push#readme",
   "dependencies": {
     "nopt": "^10.0.1",
-    "semver": "^7.8.5"
+    "semver": "^7.8.6"
   },
   "devDependencies": {
     "@babel/cli": "^8.1.5",
