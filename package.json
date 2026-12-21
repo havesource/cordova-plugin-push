@@ -23,13 +23,13 @@
   "homepage": "https://github.com/havesource/cordova-plugin-push#readme",
   "dependencies": {
     "nopt": "^10.0.1",
-    "semver": "^7.8.5"
+    "semver": "^7.8.6"
   },
   "devDependencies": {
-    "@babel/cli": "^8.1.0",
-    "@babel/core": "^8.1.2",
-    "@babel/eslint-parser": "^8.1.2",
-    "@babel/preset-env": "^8.0.7",
+    "@babel/cli": "^8.1.5",
+    "@babel/core": "^8.1.5",
+    "@babel/eslint-parser": "^8.1.5",
+    "@babel/preset-env": "^8.1.5",
     "@cordova/eslint-config": "^6.0.1",
     "nodemon": "^3.1.14"
   },
@@ -88,7 +88,7 @@
   },
   "overrides": {
     "nodemon": {
-      "minimatch": "11.0.9"
+      "minimatch": "11.0.12"
     }
   }
 }
